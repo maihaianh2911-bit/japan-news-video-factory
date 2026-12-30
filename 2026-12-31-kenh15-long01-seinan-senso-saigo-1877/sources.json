@@ -1,0 +1,704 @@
+{
+  "demo": false,
+  "duration_seconds": 419.33,
+  "release": {
+    "url": "",
+    "published": "2026-12-31",
+    "publisher": "国立国会図書館デジタルコレクション・防衛研究所戦史史料・熊本城および田原坂資料館記録",
+    "title": "西南戦争 — 明治を創った英雄・西郷隆盛と最強の薩摩士族3万人は、なぜ農民の徴兵軍に7か月で壊滅したのか（1877）"
+  },
+  "photos": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Saigo_Takamori_Portrait_by_Ishikawa_Shizumasa.jpg",
+      "title": "Saigo Takamori Portrait by Ishikawa Shizumasa.jpg",
+      "creator": "Ishikawa Shizumasa (1848-1925)",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Shimazu_Hisaharu_and_his_vassals_gathered_for_negotiations_with_Britain_after_the_Satsuma-British_War.jpg",
+      "title": "Shimazu Hisaharu and his vassals gathered for negotiations with Britain after the Satsuma-British War.jpg",
+      "creator": "上野彦馬",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://jmapps.ne.jp/ojiya_archive/det.html?data_id=5235",
+      "title": "「鹿児島征討紀聞之内 熊本川尻口本営之図」",
+      "creator": "jmapps.ne.jp",
+      "license": "CC BY",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Toshimichi_Okubo_4.jpg",
+      "title": "Toshimichi Okubo 4.jpg",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Saikai_soyo_kigen_Seikanron_no_zu_by_Utagawa_Yoshitora.jpg",
+      "title": "Saikai soyo kigen Seikanron no zu by Utagawa Yoshitora.jpg",
+      "creator": "Utagawa Yoshitora",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Number_of_Army_Conscription_in_1873.jpg",
+      "title": "Number of Army Conscription in 1873.jpg",
+      "creator": "Official Gazette Bureau of the Diet",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Itagaki_Taisuke_1870.jpg",
+      "title": "Itagaki Taisuke 1870.jpg",
+      "creator": "1870年頃の日本の写真家",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Satsuma-samurai-during-boshin-war-period.jpg",
+      "title": "Satsuma-samurai-during-boshin-war-period.jpg",
+      "creator": "Felice Beato",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Kirino_Toshiaki.jpg",
+      "title": "Kirino Toshiaki.jpg",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:KumamotoSoldiers1877.jpg",
+      "title": "KumamotoSoldiers1877.jpg",
+      "creator": "Wikimedia Commons",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Saigo_Takamori_Portrait_by_Tokonami_Masayoshi_1887.png",
+      "title": "Saigo Takamori Portrait by Tokonami Masayoshi 1887.png",
+      "creator": "Tokonami Masayoshi (床次正精), 1842–1897",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Kumamoto_Castle_oldphoto_1874.jpg",
+      "title": "Kumamoto Castle oldphoto 1874.jpg",
+      "creator": "Tomishige Rihei",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Kirino_toshiaki.jpg",
+      "title": "Kirino toshiaki.jpg",
+      "creator": "Utagawa Kunisada III",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Viscount_Tateki_Tani,_director_of_the_Peeresses%27_School.jpg",
+      "title": "Viscount Tateki Tani, director of the Peeresses' School.jpg",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Kumamoto_Castle_oldphoto_2.JPG",
+      "title": "Kumamoto Castle oldphoto 2.JPG",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Kumamoto_Castle_01n4272.jpg",
+      "title": "Kumamoto Castle 01n4272.jpg",
+      "creator": "663highland",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Imperial_troops_embarking_at_Yokohama_to_fight_the_Satsuma_rebellion_in_1877.jpg",
+      "title": "1877TroopsForSatsumaEmbarkment.jpg",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Maresuke_Nogi,_%E8%BF%91%E4%B8%96%E5%90%8D%E5%A3%AB%E5%86%99%E7%9C%9F_%E5%85%B61_-_Photo_only.jpg",
+      "title": "Maresuke Nogi, 近世名士写真 其1 - Photo only.jpg",
+      "creator": "Unknown authorUnknown author - restored by User:Adam Cuerden",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Tateki_Tani2.JPG",
+      "title": "Tateki Tani2.JPG",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Crown_Prince_Yoshihito_and_his_suite_visited_the_garden_of_Marquis_Inoue%27s_mansion_in_Uchidayama.jpg",
+      "title": "Crown Prince Yoshihito and his suite visited the garden of Marquis Inoue's mansion in Uchidayama.jpg",
+      "creator": "井上馨侯伝記編纂会 編",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:NDL-DC_1312613_02-Yamazaki_Toshinobu-%E9%B9%BF%E5%85%90%E5%B3%B6%E7%B4%80%E8%81%9E-crd.jpg",
+      "title": "NDL-DC 1312613 02-Yamazaki Toshinobu-鹿児島紀聞-crd.jpg",
+      "creator": "Yamazaki Toshinobu",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Near_Ueki_in_Seinan_War_-_1877_-_Ueno_Hikoma.png",
+      "title": "Near Ueki in Seinan War - 1877 - Ueno Hikoma.png",
+      "creator": "Ueno Hikoma",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Saigoku_seit%C5%8D_shin_shi_by_Himizuk%C5%8D_Shinsai.jpg",
+      "title": "Saigoku seitō shin shi by Himizukō Shinsai.jpg",
+      "creator": "Kobayashi Toshimitsu",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Famous_Soldiers_of_Japan.jpg",
+      "title": "Famous Soldiers of Japan.jpg",
+      "creator": "Yoshitoshi",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Keishitai1.jpg",
+      "title": "Keishitai1.jpg",
+      "creator": "不明",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Dankon-no-ie.jpg",
+      "title": "Dankon-no-ie.jpg",
+      "creator": "STA3816",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Steam-Locomotive-on-the-coast-in-Yokohama-1874-Utagawa-Hiroshige-III.png",
+      "title": "Steam-Locomotive-on-the-coast-in-Yokohama-1874-Utagawa-Hiroshige-III.png",
+      "creator": "Utagawa Hiroshige III",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Commanders_of_the_Kumamoto_garrison.jpg",
+      "title": "Commanders of the Kumamoto garrison.jpg",
+      "creator": "富重利平",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Iwao_Oyama_2.jpg",
+      "title": "Iwao Oyama 2.jpg",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Saigo_Takamori_Gunmusho_banknote_1877.jpg",
+      "title": "Saigo Takamori Gunmusho banknote 1877.jpg",
+      "creator": "PHGCOM",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Zokukai_no_shuky%C5%AB_jikken_no_zu_by_Shinsai.jpg",
+      "title": "Zokukai no shukyū jikken no zu by Shinsai.jpg",
+      "creator": "Kobayashi Toshimitsu",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Seinansensou_1.jpg",
+      "title": "Seinansensou 1.jpg",
+      "creator": "月岡芳年 TukiokaYositosi（1839-1892）",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Kawamura_Sumiyoshi.jpg",
+      "title": "Kawamura Sumiyoshi.jpg",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:1974_Japan_Sakurajima.jpg",
+      "title": "1974 Japan Sakurajima.jpg",
+      "creator": "No machine-readable author provided. Roger McLassus 1951 assumed (based on copyright claims).",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:General_Count_Yamagata_Aritomo_in_Berlin_(1889).jpg",
+      "title": "General Count Yamagata Aritomo in Berlin (1889).jpg",
+      "creator": "山県有朋公記念事業会",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Saig%C5%8D,_Shiroyama_uchijini-zu_by_Toshimitsu.jpg",
+      "title": "Saigō, Shiroyama uchijini-zu by Toshimitsu.jpg",
+      "creator": "Ukiyo Toshimitsu",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Nihon_f%C5%ABkei_sensh%C5%AB,_Kagoshima_Sakurashima_by_Kawase_Hasui_(cropped).jpg",
+      "title": "Nihon fūkei senshū, Kagoshima Sakurashima by Kawase Hasui (cropped).jpg",
+      "creator": "Hasui Kawase",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:%C5%8Ckubo_Toshimichi.jpg",
+      "title": "Ōkubo Toshimichi.jpg",
+      "creator": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:MeijiJoukyou.jpg",
+      "title": "MeijiJoukyou.jpg",
+      "creator": "Alfred Roussin",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Saigo_Takamori.jpg",
+      "title": "Saigo Takamori.jpg",
+      "creator": "C. Nakagawa (from signature)",
+      "license": "Public domain",
+      "license_url": "",
+      "edits": "Cropped and animated for the vertical frame"
+    }
+  ],
+  "voice_credit": "VOICEVOX:青山龍星",
+  "music": {
+    "title": "satie-gnossienne-1.ogg",
+    "page": "",
+    "creator": "Erik Satie / Public domain",
+    "license": ""
+  },
+  "scenes": [
+    {
+      "label": "導入",
+      "headline": "最強の薩摩士族3万人は、\nなぜ農民の徴兵軍に敗れたのか",
+      "lines": [
+        "明治政府を創り上げた最大の英雄・西郷隆盛が、わずか10年後、「逆賊」の汚名を着てその政府に銃口を向けられた。",
+        "1877年、日本最後の内戦「西南戦争」である。",
+        "西郷が率いたのは、幼い頃から剣を鍛え抜いた薩摩の最強士族3万人。",
+        "対する政府軍の主力は、昨日まで鍬を握っていた農民や町人からなる徴兵軍だった。",
+        "誰もが薩摩の圧勝を信じたこの戦いは、なぜわずか7か月で侍たちの壊滅に終わったのか。",
+        "そこには、刀と誇りだけでは決して越えられない「近代国家」という冷酷な壁があった。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "めいじせいふをつくりあげたさいだいのえいゆう、さいごうたかもりが、わずかじゅうねんご、ぎゃくぞくのおめいをきてそのせいふにじゅうこうをむけられた。",
+        "せんはっぴゃくななじゅうななねん、にほんさいごのないせん、せいなんせんそうである。",
+        "さいごうがひきいたのは、おさないころからけんをきたえぬいたさつまのさいきょうしぞくさんまんにん。",
+        "たいするせいふぐんのしゅりょくは、きのうまでくわをにぎっていたのうみんやちょうにんからなるちょうへいぐんだった。",
+        "だれもがさつまのあっしょうをしんじたこのたたかいは、なぜわずかななかげつでさむらいたちのかいめつにおわったのか。",
+        "そこには、かたなとほこりだけではけっしてこえられない、きんだいこっかというれいこくなかべがあった。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "1877年（明治10年）西南戦争",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Saigo_Takamori_Portrait_by_Ishikawa_Shizumasa.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Saigo_Takamori_Portrait_by_Ishikawa_Shizumasa.jpg",
+        "https://commons.wikimedia.org/wiki/File:Shimazu_Hisaharu_and_his_vassals_gathered_for_negotiations_with_Britain_after_the_Satsuma-British_War.jpg",
+        "https://jmapps.ne.jp/ojiya_archive/det.html?data_id=5235"
+      ]
+    },
+    {
+      "label": "第一章",
+      "headline": "職と誇りを奪われた40万人の侍",
+      "lines": [
+        "江戸幕府を倒した明治新政府を待ち受けていたのは、欧米列強に飲み込まれかねない国家存亡の危機だった。",
+        "西郷の幼馴染である大久保利通は、日本を急速に近代化するため、かつての仲間である士族の特権を次々と切り捨てた。",
+        "朝鮮半島への使節派遣をめぐる明治6年の政変で敗れた西郷は、近衛兵を連れて故郷の鹿児島へ静かに身を引いていた。",
+        "1873年の徴兵令によって、戦は武士だけの仕事ではなくなった。",
+        "さらに1876年には給与である家禄が打ち切られ、廃刀令によって武士の魂である刀まで奪われたのである。",
+        "全国で約40万戸、家族を含めれば200万人もの士族が一夜にして職と誇りを失った。",
+        "佐賀、熊本、萩で反乱が相次ぐ中、最後の火薬庫となったのが西郷の帰った鹿児島だった。",
+        "下野した西郷を慕って集まった青年たちは「私学校」を組織し、県庁の行政まで事実上掌握していた。",
+        "危機感を抱いた政府が鹿児島の弾薬庫から武器を密かに運び出そうとした瞬間、血気盛んな私学校生徒がついに暴発する。",
+        "1877年1月、弾薬庫が襲撃されたという報せを聞いた西郷は、「ちょっ、しまった」と呟いたと伝えられる。",
+        "勝算のない戦だと知りながらも、愛する弟子たちを見捨てられなかった西郷は、「おいの体をお前たちに預ける」と告げて立ち上がった。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "えどばくふをたおしためいじしんせいふをまちうけていたのは、おうべいれっきょうにのみこまれかねないこっかそんぼうのききだった。",
+        "さいごうのおさななじみであるおおくぼとしみちは、にほんをきゅうそくにきんだいかするため、かつてのなかまであるしぞくのとっけんをつぎつぎときりすてた。",
+        "ちょうせんはんとうへのしせつはけんをめぐるめいじろくねんのせいへんでやぶれたさいごうは、このえへいをつれてこきょうのかごしまへしずかにみをひいていた。",
+        "せんはっぴゃくななじゅうさんねんのちょうへいれいによって、いくさはぶしだけのしごとではなくなった。",
+        "さらにせんはっぴゃくななじゅうろくねんにはきゅうよであるかろくがうちきられ、はいとうれいによってぶしのたましいであるかたなまでうばわれたのである。",
+        "ぜんこくでやくよんじゅうまんこ、かぞくをふくめればにひゃくまんにんものしぞくがいちやにしてしょくとほこりをうしなった。",
+        "さが、くまもと、はぎではんらんがあいつぐなか、さいごのかやくことなったのがさいごうのかえったかごしまだった。",
+        "げやしたさいごうをしたってあつまったせいねんたちはしがっこうをそしきし、けんちょうのぎょうせいまでじじつじょうしょうあくしていた。",
+        "ききかんをいだいたせいふがかごしまのだんやくこからぶきをひそかにはこびだそうとしたしゅんかん、けっきさかんなしがっこうせいとがついにぼうはつする。",
+        "せんはっぴゃくななじゅうななねんいちがつ、だんやくこがしゅうげきされたというしらせをきいたさいごうは、ちょっ、しまった、とつぶやいたとつたえられる。",
+        "しょうさんのないいくさだとしりながらも、あいするでしたちをみすてられなかったさいごうは、おいのからだをおまえたちにあずける、とつげてたちあがった。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "1873〜1877年 明治改革と士族の怒り",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Toshimichi_Okubo_4.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Toshimichi_Okubo_4.jpg",
+        "https://commons.wikimedia.org/wiki/File:Saikai_soyo_kigen_Seikanron_no_zu_by_Utagawa_Yoshitora.jpg",
+        "https://commons.wikimedia.org/wiki/File:Number_of_Army_Conscription_in_1873.jpg",
+        "https://commons.wikimedia.org/wiki/File:Itagaki_Taisuke_1870.jpg",
+        "https://commons.wikimedia.org/wiki/File:Satsuma-samurai-during-boshin-war-period.jpg",
+        "https://commons.wikimedia.org/wiki/File:Kirino_Toshiaki.jpg",
+        "https://commons.wikimedia.org/wiki/File:KumamotoSoldiers1877.jpg",
+        "https://commons.wikimedia.org/wiki/File:Saigo_Takamori_Portrait_by_Tokonami_Masayoshi_1887.png"
+      ]
+    },
+    {
+      "label": "立体地図",
+      "headline": "鹿児島から熊本城への北上作戦",
+      "lines": [
+        "2月15日、鹿児島としては50年ぶりの大雪の中、薩摩軍は東京へ向けて進軍を開始した。",
+        "彼らの最初の目標は、九州鎮圧の拠点である熊本鎮台、すなわち熊本城を一気に踏み潰すことだった。",
+        "薩摩軍が携えた大砲と食糧はわずか数週間分に過ぎず、短期決戦だけが唯一の勝機だった。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "にがつじゅうごにち、かごしまとしてはごじゅうねんぶりのおおゆきのなか、さつまぐんはとうきょうへむけてしんぐんをかいしした。",
+        "かれらのさいしょのもくひょうは、きゅうしゅうちんあつのきょてんであるくまもとちんだい、すなわちくまもとじょうをいっきにふみつぶすことだった。",
+        "さつまぐんがたずさえたたいほうとしょくりょうはわずかすうしゅうかんぶんにすぎず、たんきけっせんだけがゆいいつのしょうきだった。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "1877年2月 薩摩軍3万の進撃",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Kumamoto_Castle_oldphoto_1874.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Kumamoto_Castle_oldphoto_1874.jpg"
+      ]
+    },
+    {
+      "label": "第二章",
+      "headline": "落ちなかった名城・熊本城の誤算",
+      "lines": [
+        "薩摩の幹部・桐野利秋は、「百姓兵など竹槍一本で蹴散らせる」と豪語していた。",
+        "ところが、谷干城が指揮する約3800人の熊本鎮台兵は、一歩も退かなかったのである。",
+        "谷干城は開戦直前、敵の隠れ場所をなくすため城下町を自ら焼き払い、退路を断って籠城に臨んでいた。",
+        "彼らの多くは、先年の神風連の乱で奇襲を受けて敗走した屈辱を胸に刻んでいた。",
+        "侍に見下され続けた農民出身の兵士たちにとって、この城を守り抜くことは自らの尊厳を賭けた戦いだった。",
+        "さらに加藤清正が築いた反り立つ石垣「武者返し」と近代銃の十字砲火が、薩摩軍の突撃をことごとく跳ね返す。",
+        "若き少佐・乃木希典が小倉で軍旗を奪われるほどの激戦となったものの、熊本城はついに落ちなかった。",
+        "たった1日で抜くはずだった城に足止めされたことで、九州各地の不平士族が一斉に呼応するという薩摩の計算は根底から崩れ去ったのである。",
+        "城内では食糧が底をつき、兵士たちは軍馬や雑草まで食べて極寒の冬を耐え忍んだ。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "さつまのかんぶ、きりのとしあきは、ひゃくしょうへいなどたけやりいっぽんでけちらせる、とごうごしていた。",
+        "ところが、たにたてきがしきするやくさんぜんはっぴゃくにんのくまもとちんだいへいは、いっぽもひかなかったのである。",
+        "たにたてきはかいせんちょくぜん、てきのかくればしょをなくすためじょうかまちをみずからやきはらい、たいろをたってろうじょうにのぞんでいた。",
+        "かれらのおおくは、せんねんのしんぷうれんのらんできしゅうをうけてはいそうしたくつじょくをむねにきざんでいた。",
+        "さむらいにみくだされつづけたのうみんしゅっしんのへいしたちにとって、このしろをまもりぬくことはみずからのそんげんをかけたたたかいだった。",
+        "さらにかとうきよまさがきずいたそりたついしがき、むしゃがえしときんだいじゅうのじゅうじほうかが、さつまぐんのとつげきをことごとくはねかえす。",
+        "わかきしょうさ、のぎまれすけがこくらでぐんきをうばわれるほどのげきせんとなったものの、くまもとじょうはついにおちなかった。",
+        "たったいちにちでぬくはずだったしろにあしどめされたことで、きゅうしゅうかくちのふへいしぞくがいっせいにこおうするというさつまのけいさんはこんていからくずれさったのである。",
+        "じょうないではしょくりょうがそこをつき、へいしたちはぐんばやざっそうまでたべてごっかんのふゆをたえしのんだ。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "1877年2月 52日間の籠城戦",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Kirino_toshiaki.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Kirino_toshiaki.jpg",
+        "https://commons.wikimedia.org/wiki/File:Viscount_Tateki_Tani,_director_of_the_Peeresses%27_School.jpg",
+        "https://commons.wikimedia.org/wiki/File:Kumamoto_Castle_oldphoto_2.JPG",
+        "https://commons.wikimedia.org/wiki/File:Kumamoto_Castle_01n4272.jpg",
+        "https://commons.wikimedia.org/wiki/File:Imperial_troops_embarking_at_Yokohama_to_fight_the_Satsuma_rebellion_in_1877.jpg",
+        "https://commons.wikimedia.org/wiki/File:Maresuke_Nogi,_%E8%BF%91%E4%B8%96%E5%90%8D%E5%A3%AB%E5%86%99%E7%9C%9F_%E5%85%B61_-_Photo_only.jpg",
+        "https://commons.wikimedia.org/wiki/File:Tateki_Tani2.JPG"
+      ]
+    },
+    {
+      "label": "第三章",
+      "headline": "雨の田原坂、1日32万発の銃弾",
+      "lines": [
+        "3月、熊本城を救うために南下した山縣有朋率いる政府軍本隊と薩摩軍が、わずか標高100メートルほどの峠道で激突した。",
+        "大砲と弾薬車を通せる唯一の道、「田原坂」である。",
+        "冷たい春の雨が降り続き、赤土の坂道は膝まで沈む泥沼と化した。",
+        "薩摩の一番大隊長・篠原国幹は真っ赤な陣羽織をまとって最前線に立ち、狙撃されて壮絶な戦死を遂げる。",
+        "薩摩軍の主力銃は銃口から火薬を詰める旧式のエンフィールド銃で、雨に濡れると装填速度が著しく落ちてしまう。",
+        "一方、政府軍は金属薬莢を後ろから込める最新のスナイドル銃を大量配備し、1日平均32万発もの銃弾を浴びせ続けた。",
+        "あまりの弾幕の濃さに、双方の銃弾が空中で正面衝突して溶け合った「合い玉」が何個も見つかったほどである。",
+        "それでも薩摩士族の白兵突撃に怯んだ政府軍は、旧士族出身の警視庁警察官から剣術の達人を選抜した「抜刀隊」を投入した。",
+        "17昼夜におよぶ死闘の末、3月20日、ついに田原坂は陥落する。",
+        "「雨は降る降る人馬は濡れる、越すに越されぬ田原坂」と歌われたこの死闘で、両軍あわせて8000人以上が死傷した。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "さんがつ、くまもとじょうをすくうためになんかしたやまがたありともひきいるせいふぐんほんたいとさつまぐんが、わずかひょうこうひゃくメートルほどのとうげみちでげきとつした。",
+        "たいほうとだんやくしゃをとおせるゆいいつのみち、たばるざかである。",
+        "つめたいはるのあめがふりつづき、あかつちのさかみちはひざまでしずむどろぬまとかした。",
+        "さつまのいちばんだいたいちょう、しのはらくにもとはまっかなじんばおりをまとってさいぜんせんにたち、そげきされてそうぜつなせんしをとげる。",
+        "さつまぐんのしゅりょくじゅうはじゅうこうからかやくをつめるきゅうしきのエンフィールドじゅうで、あめにぬれるとそうてんそくどがいちじるしくおちてしまう。",
+        "いっぽう、せいふぐんはきんぞくやっきょうをうしろからこめるさいしんのスナイドルじゅうをたいりょうはいびし、いちにちへいきんさんじゅうにまんぱつものじゅうだんをあびせつづけた。",
+        "あまりのだんまくのこさに、そうほうのじゅうだんがくうちゅうでしょうめんしょうとつしてとけあったあいだまがなんこもみつかったほどである。",
+        "それでもさつましぞくのはくへいとつげきにひるんだせいふぐんは、きゅうしぞくしゅっしんのけいしちょうけいさつかんからけんじゅつのたつじんをせんばつしたばっとうたいをとうにゅうした。",
+        "じゅうななちゅうやにおよぶしとうのすえ、さんがつはつか、ついにたばるざかはかんらくする。",
+        "あめはふるふるじんばはぬれる、こすにこされぬたばるざか、とうたわれたこのしとうで、りょうぐんあわせてはっせんにんいじょうがししょうした。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "1877年3月 17日間の泥濘と抜刀隊",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Crown_Prince_Yoshihito_and_his_suite_visited_the_garden_of_Marquis_Inoue%27s_mansion_in_Uchidayama.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Crown_Prince_Yoshihito_and_his_suite_visited_the_garden_of_Marquis_Inoue%27s_mansion_in_Uchidayama.jpg",
+        "https://commons.wikimedia.org/wiki/File:NDL-DC_1312613_02-Yamazaki_Toshinobu-%E9%B9%BF%E5%85%90%E5%B3%B6%E7%B4%80%E8%81%9E-crd.jpg",
+        "https://commons.wikimedia.org/wiki/File:Near_Ueki_in_Seinan_War_-_1877_-_Ueno_Hikoma.png",
+        "https://commons.wikimedia.org/wiki/File:Saigoku_seit%C5%8D_shin_shi_by_Himizuk%C5%8D_Shinsai.jpg",
+        "https://commons.wikimedia.org/wiki/File:Famous_Soldiers_of_Japan.jpg",
+        "https://commons.wikimedia.org/wiki/File:Keishitai1.jpg",
+        "https://commons.wikimedia.org/wiki/File:Dankon-no-ie.jpg"
+      ]
+    },
+    {
+      "label": "立体地図",
+      "headline": "電信網と蒸気船が分けた近代補給戦",
+      "lines": [
+        "勝敗を決した本当の要因は、個人の武勇ではなく圧倒的な「国家のシステム」だった。",
+        "政府は全国に張り巡らせた電信網で即座に指令を飛ばし、三菱の蒸気船団で兵員と弾薬を薩摩軍の背後である八代へピストン輸送したのである。",
+        "電信と蒸気船、そして中央銀行の信用力を束ねた近代国家の前に、一地方の武士団はあまりにも無力だった。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "しょうはいをけっしたほんとうのよういんは、こじんのぶゆうではなくあっとうてきなこっかのシステムだった。",
+        "せいふはぜんこくにはりめぐらせたでんしんもうでそくざにしれいをとばし、みつびしのじょうきせんだんでへいいんとだんやくをさつまぐんのはいごであるやつしろへピストンゆそうしたのである。",
+        "でんしんとじょうきせん、そしてちゅうおうぎんこうのしんようりょくをたばねたきんだいこっかのまえに、いちちほうのぶしだんはあまりにもむりょくだった。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "1877年3月〜4月 国家システム対私学校軍",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Steam-Locomotive-on-the-coast-in-Yokohama-1874-Utagawa-Hiroshige-III.png",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Steam-Locomotive-on-the-coast-in-Yokohama-1874-Utagawa-Hiroshige-III.png"
+      ]
+    },
+    {
+      "label": "第四章",
+      "headline": "枯渇する弾薬と九州山地の撤退行",
+      "lines": [
+        "4月15日、ついに熊本城の包囲は解かれ、52日間耐え抜いた城兵と援軍が手を取り合った。",
+        "政府がこの戦争に投じた軍事費は4150万円、当時の国家予算の8割を超える巨額に達した。",
+        "対する薩摩軍は鹿児島の造兵廠まで海軍に破壊され、鉛を溶かして弾丸を手作りし、独自の紙幣「西郷札」で食料を買い繋ぐしかなかった。",
+        "人吉から宮崎、さらに延岡へと九州山地を転戦するうち、3万人いた兵力は3000人ほどに激減していく。",
+        "8月には延岡の北で5万を超える政府軍に完全包囲され、西郷は陸軍大将の軍服を自ら焼き捨てて解散令を出した。",
+        "それでも最後まで従ったわずか数百人の精鋭とともに、断崖絶壁の可愛岳を夜陰に乗じて突破し、故郷・鹿児島を目指したのである。",
+        "紙切れ同然となった西郷札では弾薬一発すら買えなくなり、近代経済の差が侍たちの首をじわじわと絞め上げていった。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "しがつじゅうごにち、ついにくまもとじょうのほういはとかれ、ごじゅうににちかんたえぬいたじょうへいとえんぐんがてをとりあった。",
+        "せいふがこのせんそうにとうじたぐんじひはよんせんひゃくごじゅうまんえん、とうじのこっかよさんのはちわりをこえるきょがくにたっした。",
+        "たいするさつまぐんはかごしまのぞうへいしょうまでかいぐんにはかいされ、なまりをとかしてだんがんをてづくりし、どくじのしへい、さいごうさつでしょくりょうをかいつなぐしかなかった。",
+        "ひとよしからみやざき、さらにのべおかへときゅうしゅうさんちをてんせんするうち、さんまんにんいたへいりょくはさんぜんにんほどにげきげんしていく。",
+        "はちがつにはのべおかのきたでごまんをこえるせいふぐんにかんぜんほういされ、さいごうはりくぐんたいしょうのぐんぷくをみずからやきすててかいさんれいをだした。",
+        "それでもさいごまでしたがったわずかすうひゃくにんのせいえいとともに、だんがいぜっぺきのえのだけをやいんにじょうじてとっぱし、こきょう、かごしまをめざしたのである。",
+        "かみきれどうぜんとなったさいごうさつではだんやくいっぱつすらかえなくなり、きんだいけいざいのさがさむらいたちのくびをじわじわとしめあげていった。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "1877年4月〜8月 西郷札と可愛岳突破",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Commanders_of_the_Kumamoto_garrison.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:Commanders_of_the_Kumamoto_garrison.jpg",
+        "https://commons.wikimedia.org/wiki/File:Iwao_Oyama_2.jpg",
+        "https://commons.wikimedia.org/wiki/File:Saigo_Takamori_Gunmusho_banknote_1877.jpg",
+        "https://commons.wikimedia.org/wiki/File:Zokukai_no_shuky%C5%AB_jikken_no_zu_by_Shinsai.jpg",
+        "https://commons.wikimedia.org/wiki/File:Seinansensou_1.jpg",
+        "https://commons.wikimedia.org/wiki/File:Kawamura_Sumiyoshi.jpg"
+      ]
+    },
+    {
+      "label": "立体地図",
+      "headline": "九州縦断400キロの退却と城山包囲網",
+      "lines": [
+        "険しい山岳地帯400キロを14日間かけて踏破した西郷たちは、9月1日、ついに桜島を望む鹿児島の城山へ辿り着いた。",
+        "残された仲間はわずか370名、それを取り囲む政府軍は4万人を超えていた。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "けわしいさんがくちたいよんひゃくキロをじゅうよっかかんかけてとうはしたさいごうたちは、くがつついたち、ついにさくらじまをのぞむかごしまのしろやまへたどりついた。",
+        "のこされたなかまはわずかさんびゃくななじゅうめい、それをとりかこむせいふぐんはよんまんにんをこえていた。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "1877年8月〜9月 可愛岳突破から鹿児島帰還へ",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:1974_Japan_Sakurajima.jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:1974_Japan_Sakurajima.jpg"
+      ]
+    },
+    {
+      "label": "第五章",
+      "headline": "城山に散った最後の侍と近代日本の夜明け",
+      "lines": [
+        "総攻撃前夜、政府軍司令官の山縣有朋は、かつて尊敬した西郷へ自決と降伏を勧める最後の手紙を送ったが、返事はなかった。",
+        "1877年9月24日午前4時、3発の号砲とともに城山への一斉攻撃が始まる。",
+        "洞窟を出て坂を下った西郷は腰と太ももに銃弾を受け、桜島の方角へ正座して「晋どん、もうここらでよか」と別府晋介に介錯を託した。",
+        "享年51、鎌倉幕府以来およそ700年続いた武士の時代が完全に幕を閉じた瞬間だった。",
+        "翌年5月、東京で暗殺された大久保利通の懐には、血に染まった西郷からの古い手紙が大切に納められていたという。",
+        "この内戦で両軍あわせて1万3000人以上の尊い命が失われ、これ以降、日本国内で武力による反乱は二度と起きなくなった。",
+        "だが皮肉にも、農民の徴兵軍が最強の薩摩士族を破ったこの残酷な勝利こそが、日本が欧米列強に飲み込まれず近代国家として生き残る決定的な証明となったのである。"
+      ],
+      "visual": "photo",
+      "value": "",
+      "evidence": "",
+      "say": [
+        "そうこうげきぜんや、せいふぐんしれいかんのやまがたありともは、かつてそんけいしたさいごうへじけつとこうふくをすすめるさいごのてがみをおくったが、へんじはなかった。",
+        "せんはっぴゃくななじゅうななねんくがつにじゅうよっかごぜんよじ、さんぱつのごうほうとともにしろやまへのいっせいこうげきがはじまる。",
+        "どうくつをでてさかをくだったさいごうはこしとふとももにじゅうだんをうけ、さくらじまのほうがくへせいざして、しんどん、もうここらでよか、とべっぷしんすけにかいしゃくをたくした。",
+        "きょうねんごじゅういち、かまくらばくふいらいおよそななひゃくねんつづいたぶしのじだいがかんぜんにまくをとじたしゅんかんだった。",
+        "よくねんごがつ、とうきょうであんさつされたおおくぼとしみちのふところには、ちにそまったさいごうからのふるいてがみがたいせつにおさめられていたという。",
+        "このないせんでりょうぐんあわせていちまんさんぜんにんいじょうのとうといいのちがうしなわれ、これいこう、にほんこくないでぶりょくによるはんらんはにどとおきなくなった。",
+        "だがひにくにも、のうみんのちょうへいぐんがさいきょうのさつましぞくをやぶったこのざんこくなしょうりこそが、にほんがおうべいれっきょうにのみこまれずきんだいこっかとしていきのこるけっていてきなしょうめいとなったのである。"
+      ],
+      "cut": "",
+      "why": "",
+      "era": "1877年9月24日 武士の時代の終焉",
+      "quotes": [],
+      "speaker": "",
+      "points": [],
+      "sounds": [],
+      "posts": [],
+      "voice_roles": [],
+      "image_url": "https://commons.wikimedia.org/wiki/File:General_Count_Yamagata_Aritomo_in_Berlin_(1889).jpg",
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/File:General_Count_Yamagata_Aritomo_in_Berlin_(1889).jpg",
+        "https://commons.wikimedia.org/wiki/File:Saig%C5%8D,_Shiroyama_uchijini-zu_by_Toshimitsu.jpg",
+        "https://commons.wikimedia.org/wiki/File:Nihon_f%C5%ABkei_sensh%C5%AB,_Kagoshima_Sakurashima_by_Kawase_Hasui_(cropped).jpg",
+        "https://commons.wikimedia.org/wiki/File:%C5%8Ckubo_Toshimichi.jpg",
+        "https://commons.wikimedia.org/wiki/File:MeijiJoukyou.jpg",
+        "https://commons.wikimedia.org/wiki/File:Saigo_Takamori.jpg"
+      ]
+    }
+  ]
+}
