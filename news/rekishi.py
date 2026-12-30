@@ -487,62 +487,55 @@ def _highlight_mask(row_text: str, keywords: tuple[str, ...]) -> list[bool]:
     return mask
 
 
-def draw_rekishi_subtitle_bar(
-    frame_rgb: Image.Image,
+_SUBTITLE_BAR_CACHE: dict[tuple, tuple[tuple[int, int, int, int, int, int, int, int], Image.Image, Image.Image, Image.Image, Image.Image]] = {}
+
+
+def _build_subtitle_bar_static(
     card_text: str,
     row_ruby_tokens: list[list[tuple[str, str]]],
     theme: dict,
-    keywords: tuple[str, ...] = (),
-) -> Image.Image:
-    """Render Furigana-topped (`ふりがな`) Shippori Mincho subtitles inside a frosted lower cinema bar (`1920x1080`).
-
-    Zero fade-in blink (`100%` immediate opacity), fixed baseline geometry (zero vertical bounce whether a row has
-    furigana or not), and 2x supersampled typography for razor-sharp ruby glyphs.
-    """
+    keywords: tuple[str, ...],
+):
     rows = [r for r in (card_text or "").splitlines() if r.strip()]
     if not rows:
-        return frame_rgb
-
+        return None
     n_rows = min(2, len(rows))
     rows = rows[:n_rows]
     tokens_per_row = row_ruby_tokens[:n_rows] if len(row_ruby_tokens) >= n_rows else [_auto_ruby_tokens(r) for r in rows]
+    tok_key = tuple(tuple(r_toks) for r_toks in tokens_per_row)
+    cache_key = (card_text, tok_key, theme["name"], tuple(keywords))
+    if cache_key in _SUBTITLE_BAR_CACHE:
+        return _SUBTITLE_BAR_CACHE[cache_key]
 
     bar_x0, bar_x1 = 112, W - 112
     bar_y0, bar_y1 = (882, 1044) if n_rows == 1 else (830, 1054)
+    rx0, ry0 = bar_x0 - 2, bar_y0 - 2
+    rx1, ry1 = bar_x1 + 6, bar_y1 + 8
+    rw_box, rh_box = rx1 - rx0, ry1 - ry0
+    bw, bh = bar_x1 - bar_x0, bar_y1 - bar_y0
 
-    # 1. Frosted dark cinema backing over live video frame
-    out = frame_rgb.convert("RGBA")
-    patch = out.crop((bar_x0, bar_y0, bar_x1, bar_y1)).convert("RGB").filter(ImageFilter.GaussianBlur(radius=11.0)).convert("RGBA")
     bg_r, bg_g, bg_b = theme["bg"]
-    tint = Image.new("RGBA", patch.size, (bg_r, bg_g, bg_b, 218))
-    frosted = Image.alpha_composite(patch, tint)
+    tint = Image.new("RGBA", (bw, bh), (bg_r, bg_g, bg_b, 218))
+    bar_mask = Image.new("L", (bw, bh), 0)
+    ImageDraw.Draw(bar_mask).rounded_rectangle((0, 0, bw - 1, bh - 1), radius=14, fill=255)
 
-    bar_mask = Image.new("L", patch.size, 0)
-    ImageDraw.Draw(bar_mask).rounded_rectangle((0, 0, patch.width - 1, patch.height - 1), radius=14, fill=255)
-
-    chrome = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    chrome = Image.new("RGBA", (rw_box, rh_box), (0, 0, 0, 0))
     cd = ImageDraw.Draw(chrome, "RGBA")
-    cd.rounded_rectangle((bar_x0 + 3, bar_y0 + 6, bar_x1 + 3, bar_y1 + 6), radius=15, fill=(0, 0, 0, 138))
-    out = Image.alpha_composite(out, chrome)
-    out.paste(frosted, (bar_x0, bar_y0), bar_mask)
+    ox, oy = bar_x0 - rx0, bar_y0 - ry0
+    cd.rounded_rectangle((ox + 3, oy + 6, ox + bw + 3, oy + bh + 6), radius=15, fill=(0, 0, 0, 138))
 
-    rim = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    rim = Image.new("RGBA", (rw_box, rh_box), (0, 0, 0, 0))
     rd = ImageDraw.Draw(rim, "RGBA")
     gr, gg, gb = theme["gold"]
     ar, ag, ab = theme["accent"]
-    rd.rounded_rectangle((bar_x0, bar_y0, bar_x1 - 1, bar_y1 - 1), radius=14, outline=(gr, gg, gb, 112), width=2)
-    # Refined top accent hairline + left documentary vertical seal bar
-    rd.line((bar_x0 + 18, bar_y0 + 1, bar_x1 - 18, bar_y0 + 1), fill=(gr, gg, gb, 195), width=2)
-    rd.rounded_rectangle((bar_x0 + 18, bar_y0 + 22, bar_x0 + 25, bar_y1 - 22), radius=3, fill=(ar, ag, ab, 238))
-    out = Image.alpha_composite(out, rim)
+    rd.rounded_rectangle((ox, oy, ox + bw - 1, oy + bh - 1), radius=14, outline=(gr, gg, gb, 112), width=2)
+    rd.line((ox + 18, oy + 1, ox + bw - 18, oy + 1), fill=(gr, gg, gb, 195), width=2)
+    rd.rounded_rectangle((ox + 18, oy + 22, ox + 25, oy + bh - 22), radius=3, fill=(ar, ag, ab, 238))
 
-    # 2. 2x Supersampled Furigana + Base Mincho Typography (locked Y baselines -> 0.0px vertical bounce!)
     base_sz = 45 if n_rows == 1 else 40
     ruby_sz = 20 if n_rows == 1 else 18
-    max_text_w = (bar_x1 - bar_x0) - 110
-
+    max_text_w = bw - 110
     f_base1 = get_font(base_sz, "mincho")
-    f_ruby1 = get_font(ruby_sz, "mincho")
 
     def measure_row_tokens(toks, fb) -> float:
         return sum(fb.getlength(b_txt) for b_txt, _ in toks)
@@ -555,8 +548,7 @@ def draw_rekishi_subtitle_bar(
     SS = 2
     fb2 = get_font(base_sz * SS, "mincho")
     fr2 = get_font(ruby_sz * SS, "mincho")
-    bw2 = (bar_x1 - bar_x0) * SS
-    bh2 = (bar_y1 - bar_y0) * SS
+    bw2, bh2 = bw * SS, bh * SS
     txt_lay2 = Image.new("RGBA", (bw2, bh2), (0, 0, 0, 0))
     td2 = ImageDraw.Draw(txt_lay2, "RGBA")
 
@@ -567,8 +559,6 @@ def draw_rekishi_subtitle_bar(
         min(255, int(text_rgb[1] * 0.95)),
         min(255, int(text_rgb[2] * 0.92)),
     )
-
-    # Fixed baseline anchors relative to bar_y0 (in 1x pixels)
     row_baselines_1x = [114] if n_rows == 1 else [92, 190]
 
     for r_idx, (row_str, toks) in enumerate(zip(rows, tokens_per_row)):
@@ -589,7 +579,6 @@ def draw_rekishi_subtitle_bar(
         prev_ruby_right2 = -1e9
 
         for b_txt, r_txt, bw_seg, seg_hl in spans2:
-            # 100% continuous native OpenType base kerning (0.0px artificial gaps between Kanji & okurigana!)
             for ch_i, ch in enumerate(b_txt):
                 cx_i = cur_x2 + fb2.getlength(b_txt[:ch_i])
                 is_hl = ch_i < len(seg_hl) and seg_hl[ch_i]
@@ -599,7 +588,6 @@ def draw_rekishi_subtitle_bar(
                 td2.text((cx_i, base_y2), ch, font=fb2, fill=fill_c, anchor="ls",
                          stroke_width=5, stroke_fill=(4, 6, 10, 248))
 
-            # Draw Furigana (ルビ) centered cleanly above its Kanji span, auto-fitting single-kanji 3-mora readings
             if r_txt:
                 f_r_use = fr2
                 rw_seg = f_r_use.getlength(r_txt)
@@ -631,9 +619,41 @@ def draw_rekishi_subtitle_bar(
                     prev_ruby_right2 = rx2 + rw_seg
             cur_x2 += bw_seg
 
-    txt_lay1 = txt_lay2.resize((bar_x1 - bar_x0, bar_y1 - bar_y0), Image.Resampling.LANCZOS)
-    out.alpha_composite(txt_lay1, (bar_x0, bar_y0))
-    return out.convert("RGB")
+    txt_lay1 = txt_lay2.resize((bw, bh), Image.Resampling.LANCZOS)
+    rim.alpha_composite(txt_lay1, (ox, oy))
+    if len(_SUBTITLE_BAR_CACHE) >= 160:
+        _SUBTITLE_BAR_CACHE.pop(next(iter(_SUBTITLE_BAR_CACHE)))
+    entry = ((rx0, ry0, rx1, ry1, bar_x0, bar_y0, bar_x1, bar_y1), tint, bar_mask, chrome, rim)
+    _SUBTITLE_BAR_CACHE[cache_key] = entry
+    return entry
+
+
+def draw_rekishi_subtitle_bar(
+    frame_rgb: Image.Image,
+    card_text: str,
+    row_ruby_tokens: list[list[tuple[str, str]]],
+    theme: dict,
+    keywords: tuple[str, ...] = (),
+) -> Image.Image:
+    """Render Furigana-topped (`ふりがな`) Shippori Mincho subtitles inside a frosted lower cinema bar (`1920x1080`)."""
+    built = _build_subtitle_bar_static(card_text, row_ruby_tokens, theme, keywords)
+    if built is None:
+        return frame_rgb
+    (rx0, ry0, rx1, ry1, bar_x0, bar_y0, bar_x1, bar_y1), tint, bar_mask, chrome, rim_txt = built
+    region = frame_rgb.crop((rx0, ry0, rx1, ry1)).convert("RGBA")
+    raw_patch = frame_rgb.crop((bar_x0, bar_y0, bar_x1, bar_y1)).convert("RGB")
+    if _cv2 is not None:
+        b_arr = _cv2.GaussianBlur(np.asarray(raw_patch, dtype=np.uint8), (0, 0), 11.0)
+        patch = Image.fromarray(b_arr, "RGB").convert("RGBA")
+    else:
+        patch = raw_patch.filter(ImageFilter.GaussianBlur(radius=11.0)).convert("RGBA")
+    frosted = Image.alpha_composite(patch, tint)
+    region = Image.alpha_composite(region, chrome)
+    region.paste(frosted, (bar_x0 - rx0, bar_y0 - ry0), bar_mask)
+    region = Image.alpha_composite(region, rim_txt)
+    out = frame_rgb.copy()
+    out.paste(region.convert("RGB"), (rx0, ry0))
+    return out
 
 
 # ---------------------------------------------------------------------------
@@ -645,25 +665,47 @@ _BLUR_BG_CACHE: dict[tuple, tuple[Image.Image, Image.Image]] = {}
 _PORTRAIT_STAGE_CACHE: dict[tuple, tuple[Image.Image, Image.Image]] = {}
 
 
+_FACE_CACHE: dict[tuple, tuple[Image.Image, tuple[float, float, float, float] | None]] = {}
+
+
 def _detect_top_face(im: Image.Image) -> tuple[float, float, float, float] | None:
     """Return `(cx, cy, top_y, bot_y)` in `0..1` of the highest/main human face when YuNet is available."""
+    key = (id(im), im.size)
+    cached = _FACE_CACHE.get(key)
+    if cached is not None and cached[0] is im:
+        return cached[1]
+    res = None
     try:
         boxes = faces.main_faces(faces.find(im) or [])
-        if not boxes:
-            return None
-        top_y = min(b[1] for b in boxes)
-        bot_y = max(b[3] for b in boxes)
-        cx = sum((b[0] + b[2]) * 0.5 for b in boxes) / len(boxes)
-        cy = sum((b[1] + b[3]) * 0.5 for b in boxes) / len(boxes)
-        return (cx, cy, top_y, bot_y)
+        if boxes:
+            top_y = min(b[1] for b in boxes)
+            bot_y = max(b[3] for b in boxes)
+            cx = sum((b[0] + b[2]) * 0.5 for b in boxes) / len(boxes)
+            cy = sum((b[1] + b[3]) * 0.5 for b in boxes) / len(boxes)
+            res = (cx, cy, top_y, bot_y)
     except Exception:
-        return None
+        res = None
+    if len(_FACE_CACHE) >= 96:
+        _FACE_CACHE.pop(next(iter(_FACE_CACHE)))
+    _FACE_CACHE[key] = (im, res)
+    return res
+
+
+_NP_SRC_CACHE: dict[tuple, tuple[Image.Image, np.ndarray]] = {}
 
 
 def _warp_subpixel_box(src_rgb: Image.Image, x0: float, y0: float, cw: float, ch: float, out_w: int, out_h: int) -> Image.Image:
     """Single-pass float32 sub-pixel bicubic crop/scale via `cv2.warpAffine(..., INTER_CUBIC)`."""
     if _cv2 is not None:
-        arr = np.asarray(src_rgb, dtype=np.uint8)
+        key = (id(src_rgb), src_rgb.size)
+        cached_arr = _NP_SRC_CACHE.get(key)
+        if cached_arr is not None and cached_arr[0] is src_rgb:
+            arr = cached_arr[1]
+        else:
+            arr = np.asarray(src_rgb, dtype=np.uint8)
+            if len(_NP_SRC_CACHE) >= 16:
+                _NP_SRC_CACHE.pop(next(iter(_NP_SRC_CACHE)))
+            _NP_SRC_CACHE[key] = (src_rgb, arr)
         sx = cw / float(out_w)
         sy = ch / float(out_h)
         tx = x0 + 0.5 * sx - 0.5
@@ -701,7 +743,17 @@ def _extract_photo_image(photo, u: float) -> Image.Image:
         return photo.clip.at(clamp(u) * span).convert("RGB")
     if getattr(photo, "footage", None) is not None:
         return photo.footage.at(clamp(u) * 5.0, 5.0).convert("RGB")
-    return photo.image.convert("RGB")
+    im = photo.image
+    if im.mode == "RGB":
+        return im
+    cached_rgb = getattr(photo, "_cached_rgb_image", None)
+    if cached_rgb is None or cached_rgb[0] is not im:
+        cached_rgb = (im, im.convert("RGB"))
+        try:
+            photo._cached_rgb_image = cached_rgb
+        except Exception:
+            pass
+    return cached_rgb[1]
 
 
 @lru_cache(maxsize=1)
@@ -780,10 +832,94 @@ def _apply_atmospheric_particles(arr: np.ndarray, theme: dict, t_abs: float) -> 
         arr[dy0:dy1, dx0:dx1] = patch * (1.0 - k * 0.45) + p["col"] * k
 
 
+@lru_cache(maxsize=1)
+def _nihonshi_lut_u8() -> np.ndarray:
+    x = np.arange(256, dtype=np.float32)
+    lut = np.empty((1, 256, 3), dtype=np.uint8)
+    lut[0, :, 0] = np.clip(np.round(x * 1.02 + 2.0), 0, 255).astype(np.uint8)
+    lut[0, :, 1] = np.clip(np.round(x * 1.00 + 1.0), 0, 255).astype(np.uint8)
+    lut[0, :, 2] = np.clip(np.round(x * 0.96), 0, 255).astype(np.uint8)
+    return lut
+
+
+@lru_cache(maxsize=1)
+def _sekaishi_mat_f32() -> np.ndarray:
+    lw = np.array([0.299, 0.587, 0.114], dtype=np.float32)
+    m = np.zeros((3, 4), dtype=np.float32)
+    m[0, :3] = lw * 0.05
+    m[0, 0] += 0.93
+    m[1, :3] = lw * 0.03
+    m[1, 1] += 0.97
+    m[1, 3] = 1.0
+    m[2, :3] = lw * 0.02
+    m[2, 2] += 1.02
+    m[2, 3] = 3.5
+    return m
+
+
+@lru_cache(maxsize=1)
+def _widescreen_vignette_u8() -> np.ndarray:
+    v = np.clip(np.round(_widescreen_vignette_mul() * 255.0), 0, 255).astype(np.uint8)
+    return np.broadcast_to(v, (H, W, 3)).copy()
+
+
+@lru_cache(maxsize=1)
+def _static_micro_grain_u8() -> tuple[np.ndarray, np.ndarray]:
+    g = np.round(_static_micro_grain()).astype(np.int16)
+    pos = np.broadcast_to(np.clip(g, 0, 16).astype(np.uint8), (H, W, 3)).copy()
+    neg = np.broadcast_to(np.clip(-g, 0, 16).astype(np.uint8), (H, W, 3)).copy()
+    return pos, neg
+
+
+def _apply_atmospheric_particles_u8(arr_u8: np.ndarray, theme: dict, t_abs: float) -> None:
+    """In-place blend of 44 tiny drifting bokeh embers / projector dust motes directly on uint8 frame."""
+    span_w, span_h = float(W + 48), float(H + 48)
+    for p in _particle_table(theme["name"]):
+        ph = p["phase"]
+        om = p["omega"]
+        cx = ((p["x0"] + p["vx"] * t_abs + p["amp_x"] * math.sin(om * t_abs + ph)) % span_w) - 24.0
+        cy = ((p["y0"] + p["vy"] * t_abs + p["amp_y"] * math.cos(om * 0.85 * t_abs + ph)) % span_h) - 24.0
+        pulse = 0.72 + 0.28 * math.sin(om * 1.3 * t_abs + ph * 1.7)
+        al = p["alpha"] * pulse
+        rad = p["rad"]
+        ix, iy = int(round(cx)), int(round(cy))
+        x0, x1 = ix - rad, ix + rad + 1
+        y0, y1 = iy - rad, iy + rad + 1
+        if x1 <= 0 or y1 <= 0 or x0 >= W or y0 >= H:
+            continue
+        sx0, sy0 = max(0, -x0), max(0, -y0)
+        dx0, dy0 = max(0, x0), max(0, y0)
+        dx1, dy1 = min(W, x1), min(H, y1)
+        w_s, h_s = dx1 - dx0, dy1 - dy0
+        if w_s <= 0 or h_s <= 0:
+            continue
+        k = p["kern"][sy0:sy0 + h_s, sx0:sx0 + w_s] * al
+        patch_f = arr_u8[dy0:dy1, dx0:dx1].astype(np.float32)
+        blended = patch_f * (1.0 - k * 0.45) + p["col"] * k
+        arr_u8[dy0:dy1, dx0:dx1] = np.clip(blended, 0.0, 255.0).astype(np.uint8)
+
+
 def _grade_archival_widescreen(frame_rgb: Image.Image, theme: dict, frame_idx: int = 0, add_vignette: bool = True) -> Image.Image:
     """Apply warm museum (`nihonshi`) or silver-halide archive (`sekaishi`) grade + live drifting atmospheric particles."""
-    arr = np.asarray(frame_rgb.convert("RGB"), dtype=np.float32)
+    rgb_im = frame_rgb if frame_rgb.mode == "RGB" else frame_rgb.convert("RGB")
     t_abs = frame_idx / float(FPS)
+    if _cv2 is not None:
+        u8 = np.asarray(rgb_im, dtype=np.uint8)
+        if theme["name"] == "nihonshi":
+            u8 = _cv2.LUT(u8, _nihonshi_lut_u8())
+        else:
+            u8 = _cv2.transform(u8, _sekaishi_mat_f32())
+        if add_vignette:
+            u8 = _cv2.multiply(u8, _widescreen_vignette_u8(), scale=1.0 / 255.0)
+        else:
+            u8 = u8.copy()
+        _apply_atmospheric_particles_u8(u8, theme, t_abs)
+        g_pos, g_neg = _static_micro_grain_u8()
+        u8 = _cv2.add(u8, g_pos)
+        u8 = _cv2.subtract(u8, g_neg)
+        return Image.fromarray(u8, "RGB")
+
+    arr = np.asarray(rgb_im, dtype=np.float32)
     if theme["name"] == "nihonshi":
         arr[..., 0] = np.clip(arr[..., 0] * 1.02 + 2.0, 0, 255)
         arr[..., 1] = np.clip(arr[..., 1] * 1.00 + 1.0, 0, 255)
@@ -793,10 +929,8 @@ def _grade_archival_widescreen(frame_rgb: Image.Image, theme: dict, frame_idx: i
         arr[..., 0] = np.clip(arr[..., 0] * 0.93 + luma * 0.05, 0, 255)
         arr[..., 1] = np.clip(arr[..., 1] * 0.97 + luma * 0.03 + 1.0, 0, 255)
         arr[..., 2] = np.clip(arr[..., 2] * 1.02 + luma * 0.02 + 3.5, 0, 255)
-
     if add_vignette:
         arr = arr * _widescreen_vignette_mul()
-
     _apply_atmospheric_particles(arr, theme, t_abs)
     out = np.clip(arr + _static_micro_grain(), 0, 255).astype(np.uint8)
     return Image.fromarray(out, "RGB")
@@ -933,7 +1067,7 @@ def render_archival_shot(
         # Wide cinema upper-body museum plate (`980x796` centered above subtitle bar — fills widescreen boldly,
         # border stays 100% stationary & intact) + ONE continuous +32% subpixel push-in INSIDE the portrait plate!
         bg_blur = _get_blurred_museum_bg(raw, theme)
-        stage = _convex_subpixel_box(bg_blur, W, H, 1.00, 1.12, 0.46, 0.50, 0.54, 0.46, ez).convert("RGBA")
+        stage = _convex_subpixel_box(bg_blur, W, H, 1.00, 1.12, 0.46, 0.50, 0.54, 0.46, ez)
 
         vp_w, vp_h = 980, 796
         px0 = (W - vp_w) // 2
@@ -956,19 +1090,28 @@ def render_archival_shot(
             head_top_norm=head_top,
         )
 
-        deco = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-        dd = ImageDraw.Draw(deco, "RGBA")
-        dd.rounded_rectangle((px0 + 8, py0 + 12, px0 + vp_w + 8, py0 + vp_h + 12), radius=8, fill=(0, 0, 0, 185))
-        stage = Image.alpha_composite(stage, deco)
-        stage.paste(inner.convert("RGBA"), (px0, py0))
-
-        rim = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-        gr, gg, gb = theme["gold"]
-        ImageDraw.Draw(rim, "RGBA").rectangle(
-            (px0 - 2, py0 - 2, px0 + vp_w + 1, py0 + vp_h + 1), outline=(gr, gg, gb, 195), width=2
-        )
-        stage = Image.alpha_composite(stage, rim)
-        return _grade_archival_widescreen(stage.convert("RGB"), theme, frame_idx=frame_idx, add_vignette=True)
+        bx0, by0, bx1, by1 = px0 - 3, py0 - 3, px0 + vp_w + 10, py0 + vp_h + 14
+        vp_key = (theme["name"], vp_w, vp_h)
+        if vp_key not in _PORTRAIT_STAGE_CACHE:
+            deco = Image.new("RGBA", (bx1 - bx0, by1 - by0), (0, 0, 0, 0))
+            ImageDraw.Draw(deco, "RGBA").rounded_rectangle(
+                (px0 - bx0 + 8, py0 - by0 + 12, px0 - bx0 + vp_w + 8, py0 - by0 + vp_h + 12),
+                radius=8, fill=(0, 0, 0, 185),
+            )
+            gr, gg, gb = theme["gold"]
+            rim = Image.new("RGBA", (bx1 - bx0, by1 - by0), (0, 0, 0, 0))
+            ImageDraw.Draw(rim, "RGBA").rectangle(
+                (px0 - bx0 - 2, py0 - by0 - 2, px0 - bx0 + vp_w + 1, py0 - by0 + vp_h + 1),
+                outline=(gr, gg, gb, 195), width=2,
+            )
+            _PORTRAIT_STAGE_CACHE[vp_key] = (deco, rim)
+        deco, rim = _PORTRAIT_STAGE_CACHE[vp_key]
+        sub_stage = stage.crop((bx0, by0, bx1, by1)).convert("RGBA")
+        sub_stage = Image.alpha_composite(sub_stage, deco)
+        sub_stage.paste(inner.convert("RGBA"), (px0 - bx0, py0 - by0))
+        sub_stage = Image.alpha_composite(sub_stage, rim).convert("RGB")
+        stage.paste(sub_stage, (bx0, by0))
+        return _grade_archival_widescreen(stage, theme, frame_idx=frame_idx, add_vignette=True)
 
     # Landscape / 4:3 Archival Photo or Wide Panoramic Triptych -> ONE continuous +28..32% camera move
     fx, fy = getattr(photo, "focus", (0.5, 0.38)) or (0.5, 0.38)
@@ -1625,6 +1768,9 @@ def _draw_accent_highlighted_row(
                   stroke_width=stroke_w, stroke_fill=(5, 7, 12, int(alpha * 0.96)))
 
 
+_HOOK_OVERLAY_CACHE: dict[tuple, Image.Image] = {}
+
+
 def draw_opening_paradox_hook(
     base_rgb: Image.Image,
     release,
@@ -1636,17 +1782,25 @@ def draw_opening_paradox_hook(
     """Render Scene 0 Opening Paradox Hook Overlay (`1920x1080`, 100% crisp from `t=0.0s`)."""
     out = base_rgb.convert("RGBA")
     layout_mode = str(rk_scene.get("hook_layout") or ("left_stage" if out else "bottom_left")).strip().lower()
+    series = str(rk_top.get("series") or theme["series"]).replace("｜", "・").strip()
+    topic = str(rk_top.get("topic") or release.masthead or release.title).replace("｜", "・").strip()
+    years = str(rk_top.get("years") or getattr(beat, "era", "")).strip()
+    eyebrow = f"{series}  ・  {topic}" + (f"（{years}）" if years and years not in topic else "")
+    headline_raw = str(rk_scene.get("hook_headline") or rk_top.get("hook_headline") or beat.headline or beat.lines[0]).strip()
+    highlights = tuple(rk_scene.get("hook_highlights") or rk_top.get("hook_highlights") or release.keywords or ())
+    sub_note = str(rk_scene.get("hook_sub") or rk_top.get("hook_sub") or "").strip()
+
+    h_key = (theme["name"], layout_mode, eyebrow, headline_raw, highlights, sub_note)
+    if h_key in _HOOK_OVERLAY_CACHE:
+        return Image.alpha_composite(out, _HOOK_OVERLAY_CACHE[h_key]).convert("RGB")
 
     # Smooth directional dark cinema vignette (left + lower stage) so portrait/photo stays dramatic & text is 100% legible
-    vig = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
     if layout_mode == "bottom_left":
-        # Keep upper-middle faces (e.g. Seoul 1950 helmets) bright while shading lower-left headline stage
         ly = np.clip((yy - H * 0.34) / (H * 0.60), 0.0, 1.0) ** 1.25
         lx = np.clip(1.18 - (xx / (W * 0.88)), 0.18, 1.0)
         alpha_arr = np.clip(ly * lx * 236.0 + np.clip((1.0 - yy / 180.0), 0.0, 1.0) * 95.0, 0.0, 238.0)
     else:
-        # Left two-thirds cinema stage for right-positioned vertical historical portrait (e.g. Hijikata Toshizo)
         lx = np.clip(1.28 - (xx / (W * 0.72)), 0.0, 1.0) ** 1.15
         ly = 0.72 + 0.28 * np.clip((yy - H * 0.30) / (H * 0.65), 0.0, 1.0)
         alpha_arr = np.clip(lx * ly * 232.0, 0.0, 236.0)
@@ -1655,24 +1809,15 @@ def draw_opening_paradox_hook(
     vig_arr = np.zeros((H, W, 4), dtype=np.uint8)
     vig_arr[..., 0], vig_arr[..., 1], vig_arr[..., 2] = bg_r, bg_g, bg_b
     vig_arr[..., 3] = alpha_arr.astype(np.uint8)
-    out = Image.alpha_composite(out, Image.fromarray(vig_arr, "RGBA"))
+    vig_rgba = Image.fromarray(vig_arr, "RGBA")
 
     lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(lay, "RGBA")
 
-    series = str(rk_top.get("series") or theme["series"]).replace("｜", "・").strip()
-    topic = str(rk_top.get("topic") or release.masthead or release.title).replace("｜", "・").strip()
-    years = str(rk_top.get("years") or getattr(beat, "era", "")).strip()
-    eyebrow = f"{series}  ・  {topic}" + (f"（{years}）" if years and years not in topic else "")
-
-    headline_raw = str(rk_scene.get("hook_headline") or rk_top.get("hook_headline") or beat.headline or beat.lines[0]).strip()
     h_rows = [r.strip() for r in headline_raw.splitlines() if r.strip()]
     if len(h_rows) == 1 and len(h_rows[0]) > 15:
         h_rows = split_balanced_rows(h_rows[0], max_rows=2, max_chars_one=15, target_max_chars=16)
     h_rows = h_rows[:3]
-
-    highlights = tuple(rk_scene.get("hook_highlights") or rk_top.get("hook_highlights") or release.keywords or ())
-    sub_note = str(rk_scene.get("hook_sub") or rk_top.get("hook_sub") or "").strip()
 
     x_left = 108
     max_w = 1040 if layout_mode != "bottom_left" else 1380
@@ -1712,7 +1857,11 @@ def draw_opening_paradox_hook(
         d.text((x_left, rule_y + 38), sub_note, font=f_sub, fill=(*theme["muted"], 238), anchor="ls",
                stroke_width=3, stroke_fill=(0, 0, 0, 215))
 
-    return Image.alpha_composite(out, lay).convert("RGB")
+    combined_hook = Image.alpha_composite(vig_rgba, lay)
+    if len(_HOOK_OVERLAY_CACHE) >= 12:
+        _HOOK_OVERLAY_CACHE.pop(next(iter(_HOOK_OVERLAY_CACHE)))
+    _HOOK_OVERLAY_CACHE[h_key] = combined_hook
+    return Image.alpha_composite(out, combined_hook).convert("RGB")
 
 
 def draw_chapter_card(
@@ -1789,6 +1938,9 @@ def draw_chapter_card(
     return Image.alpha_composite(canvas, lay).convert("RGB")
 
 
+_CHRONO_STAMP_CACHE: dict[tuple, tuple[tuple[int, int, int, int] | None, Image.Image | None]] = {}
+
+
 def draw_chrono_stamp_and_credit(
     frame_rgb: Image.Image,
     stamp: str,
@@ -1803,65 +1955,79 @@ def draw_chrono_stamp_and_credit(
     if not stamp_clean and not credit_clean:
         return frame_rgb
 
-    out = frame_rgb.convert("RGBA")
-    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    d = ImageDraw.Draw(lay, "RGBA")
+    sf_key = tuple(stamp_flag) if isinstance(stamp_flag, (list, tuple)) else stamp_flag
+    c_key = (stamp_clean, credit_clean, theme["name"], sf_key, topic_hint)
+    if c_key not in _CHRONO_STAMP_CACHE:
+        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        d = ImageDraw.Draw(lay, "RGBA")
 
-    if stamp_clean:
-        from . import chiri as _chiri_flags
-        flag_spec: dict = {}
-        if isinstance(stamp_flag, (list, tuple)):
-            flag_spec["flags"] = list(stamp_flag)
-        elif stamp_flag is False or (isinstance(stamp_flag, str) and stamp_flag.strip()):
-            flag_spec["flag"] = stamp_flag
-        s_codes = _chiri_flags.resolve_flag_codes(flag_spec, stamp_clean, topic_hint, max_flags=3, auto_detect=True)
-        if not s_codes and stamp_flag is not False and theme.get("name") == "nihonshi":
-            s_codes = ("jp",)
-        fw_s, fh_s, fpad_s = 30, 20, 3
-        fgap_s = 5
-        s_imgs = [
-            im for c in s_codes[:3]
-            if (im := _chiri_flags.render_flag_badge_rgba(c, width=fw_s, height=fh_s, radius=4, pad=fpad_s)) is not None
-        ]
-        flags_w = (len(s_imgs) * fw_s + (len(s_imgs) - 1) * fgap_s) if s_imgs else 0
+        if stamp_clean:
+            from . import chiri as _chiri_flags
+            flag_spec: dict = {}
+            if isinstance(stamp_flag, (list, tuple)):
+                flag_spec["flags"] = list(stamp_flag)
+            elif stamp_flag is False or (isinstance(stamp_flag, str) and stamp_flag.strip()):
+                flag_spec["flag"] = stamp_flag
+            s_codes = _chiri_flags.resolve_flag_codes(flag_spec, stamp_clean, topic_hint, max_flags=3, auto_detect=True)
+            if not s_codes and stamp_flag is not False and theme.get("name") == "nihonshi":
+                s_codes = ("jp",)
+            fw_s, fh_s, fpad_s = 30, 20, 3
+            fgap_s = 5
+            s_imgs = [
+                im for c in s_codes[:3]
+                if (im := _chiri_flags.render_flag_badge_rgba(c, width=fw_s, height=fh_s, radius=4, pad=fpad_s)) is not None
+            ]
+            flags_w = (len(s_imgs) * fw_s + (len(s_imgs) - 1) * fgap_s) if s_imgs else 0
 
-        fs = get_font(25, "mincho")
-        tw = d.textlength(stamp_clean, font=fs)
-        extra_w = (flags_w + 18) if s_imgs else 0
-        bw = int(round(tw + 44 + extra_w))
-        bh = 48
-        x1 = W - 56
-        x0 = x1 - bw
-        y0 = 40
-        y1 = y0 + bh
-        d.rounded_rectangle((x0 + 2, y0 + 4, x1 + 2, y1 + 4), radius=8, fill=(0, 0, 0, 130))
-        d.rounded_rectangle((x0, y0, x1, y1), radius=8, fill=(*theme["bg"], 216), outline=(*theme["gold"], 172), width=1)
-        d.rounded_rectangle((x1 - 13, y0 + 10, x1 - 8, y1 - 10), radius=2, fill=(*theme["accent"], 245))
-        tx_s = x0 + 18
-        if s_imgs:
-            fx_cur = x0 + 15
-            fy_top = y0 + (bh - fh_s) // 2
-            for s_im in s_imgs:
-                _chiri_flags._paste_flag_badge(lay, s_im, fx_cur, fy_top, pad=fpad_s, opacity=1.0)
-                fx_cur += fw_s + fgap_s
-            sep_x = fx_cur - fgap_s + 8
-            d.line((sep_x, y0 + 11, sep_x, y1 - 11), fill=(*theme["gold"], 128), width=1)
-            tx_s = sep_x + 10
-        d.text((tx_s, y0 + 34), stamp_clean, font=fs, fill=(*theme["text"], 250), anchor="ls",
-               stroke_width=2, stroke_fill=(0, 0, 0, 210))
+            fs = get_font(25, "mincho")
+            tw = d.textlength(stamp_clean, font=fs)
+            extra_w = (flags_w + 18) if s_imgs else 0
+            bw = int(round(tw + 44 + extra_w))
+            bh = 48
+            x1 = W - 56
+            x0 = x1 - bw
+            y0 = 40
+            y1 = y0 + bh
+            d.rounded_rectangle((x0 + 2, y0 + 4, x1 + 2, y1 + 4), radius=8, fill=(0, 0, 0, 130))
+            d.rounded_rectangle((x0, y0, x1, y1), radius=8, fill=(*theme["bg"], 216), outline=(*theme["gold"], 172), width=1)
+            d.rounded_rectangle((x1 - 13, y0 + 10, x1 - 8, y1 - 10), radius=2, fill=(*theme["accent"], 245))
+            tx_s = x0 + 18
+            if s_imgs:
+                fx_cur = x0 + 15
+                fy_top = y0 + (bh - fh_s) // 2
+                for s_im in s_imgs:
+                    _chiri_flags._paste_flag_badge(lay, s_im, fx_cur, fy_top, pad=fpad_s, opacity=1.0)
+                    fx_cur += fw_s + fgap_s
+                sep_x = fx_cur - fgap_s + 8
+                d.line((sep_x, y0 + 11, sep_x, y1 - 11), fill=(*theme["gold"], 128), width=1)
+                tx_s = sep_x + 10
+            d.text((tx_s, y0 + 34), stamp_clean, font=fs, fill=(*theme["text"], 250), anchor="ls",
+                   stroke_width=2, stroke_fill=(0, 0, 0, 210))
 
-    if credit_clean:
-        credit_clean = credit_clean.replace("｜", "・")
-        fc = get_font(17, "mincho")
-        if len(credit_clean) > 48:
-            credit_clean = credit_clean[:47] + "…"
-        cw = d.textlength(credit_clean, font=fc)
-        cx1 = W - 58
-        cy = 114 if stamp_clean else 58  # neatly tucked below top-right chronological stamp (100% clear of lower bar!)
-        d.text((cx1 - cw, cy), credit_clean, font=fc, fill=(*theme["muted"], 205), anchor="ls",
-               stroke_width=3, stroke_fill=(0, 0, 0, 225))
+        if credit_clean:
+            cc_str = credit_clean.replace("｜", "・")
+            fc = get_font(17, "mincho")
+            if len(cc_str) > 48:
+                cc_str = cc_str[:47] + "…"
+            cw = d.textlength(cc_str, font=fc)
+            cx1 = W - 58
+            cy = 114 if stamp_clean else 58
+            d.text((cx1 - cw, cy), cc_str, font=fc, fill=(*theme["muted"], 205), anchor="ls",
+                   stroke_width=3, stroke_fill=(0, 0, 0, 225))
 
-    return Image.alpha_composite(out, lay).convert("RGB")
+        bbox = lay.getbbox()
+        if len(_CHRONO_STAMP_CACHE) >= 64:
+            _CHRONO_STAMP_CACHE.pop(next(iter(_CHRONO_STAMP_CACHE)))
+        _CHRONO_STAMP_CACHE[c_key] = (bbox, lay.crop(bbox) if bbox else None)
+
+    bbox, sub_lay = _CHRONO_STAMP_CACHE[c_key]
+    if not bbox or sub_lay is None:
+        return frame_rgb
+    sub_bg = frame_rgb.crop(bbox).convert("RGBA")
+    comp = Image.alpha_composite(sub_bg, sub_lay).convert("RGB")
+    out = frame_rgb.copy()
+    out.paste(comp, (bbox[0], bbox[1]))
+    return out
 
 
 # ---------------------------------------------------------------------------
